@@ -1,51 +1,79 @@
 # Emotion-Analysis-Using-NLP
-Emotion Detection Using NLP
+Emotion Detection using NLP
 
 Project Overview
 
-This project focuses on detecting emotions from text using Natural Language Processing (NLP) and Machine Learning.
+This project focuses on detecting human emotions from text using Natural Language Processing (NLP) and Machine Learning.
 
-The text data is preprocessed and converted into numerical features using TF-IDF Vectorization. A Multinomial Naive Bayes classifier is then trained to predict the emotion associated with the input text.
+The model classifies text into six emotion categories: Joy, Sadness, Anger, Fear, Love, and Surprise.
 
 Technologies Used
 
 Python
 
-Google Colab
-
 Pandas
 
 NumPy
 
-NLTK
-
 Scikit-learn
 
-TF-IDF Vectorizer
+NLTK
 
-Multinomial Naive Bayes
+Matplotlib
+
+Google Colab
 
 Project Workflow
 
-Data loading and exploration
+Loaded and explored the emotion dataset.
 
-Text preprocessing
+Performed text preprocessing and cleaning.
 
-Tokenization and stemming using PorterStemmer
+Applied Porter Stemming for word normalization.
 
-Text feature extraction using TF-IDF Vectorizer
+Used TF-IDF Vectorizer for feature extraction.
 
-Splitting data into training and testing sets
+Split the dataset into training and testing sets (80:20).
 
-Model training using Multinomial Naive Bayes
+Trained the model using Multinomial Naive Bayes.
 
-Emotion prediction on text inputs
+Evaluated the model using accuracy score.
 
-Model evaluation
+Tested the model with new text inputs.
+
+Model Details
+
+Algorithm: Multinomial Naive Bayes
+
+Feature Extraction: TF-IDF Vectorizer
+
+Train-Test Split: 80:20
+
+Test Accuracy: 100%
+
+Note: The reported accuracy is based on the provided dataset and the selected train-test split. Performance may vary on real-world text.
+
+Emotion Categories
+
+Joy
+
+Sadness
+
+Anger
+
+Fear
+
+Love
+
+Surprise
 
 Project Structure
 
-Emotion_analysis_using_NLP.ipynb - Complete project implementation.
+Emotion-Analysis-Using-NLP/
+│
+├── Emotion analysis using NLP.ipynb
+├── emotion_dataset_1000.csv
+└── README.md
 
 How to Run
 
@@ -53,16 +81,10 @@ Clone or download this repository.
 
 Open the notebook in Google Colab or Jupyter Notebook.
 
-Install the required libraries if they are not already available.
-
-Provide the dataset in the expected location.
+Ensure the dataset is available in the same working directory.
 
 Run the notebook cells sequentially.
 
-Note
+Conclusion
 
-This project was implemented and practised using Google Colab.
-
-Author
-
-Shantanu Aptikar
+This project demonstrates how NLP preprocessing, TF-IDF feature extraction, and Multinomial Naive Bayes can be used together to classify emotions from text.
